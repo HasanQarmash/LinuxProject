@@ -1,0 +1,2 @@
+ospf_state: down
+ospf_are: 0.0.0.0

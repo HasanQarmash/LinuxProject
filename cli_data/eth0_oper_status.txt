@@ -1,0 +1,2 @@
+oper_status: LinkUp
+first_name: AHMAD

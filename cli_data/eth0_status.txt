@@ -1,0 +1,2 @@
+admin_status: up
+oper_status: up

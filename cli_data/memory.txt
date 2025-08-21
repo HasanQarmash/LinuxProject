@@ -1,0 +1,2 @@
+total_memory: 4096000
+available_memory: 1000000
